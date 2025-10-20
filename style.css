@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-image: url(https://images.indianexpress.com/2021/11/fireworks-1953253_1920.jpg);
+  color: #fff;
+  font-family: 'Times New Roman', Times, serif;
+  overflow: hidden;
+}
+
+.diwali-container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.blinking-text {
+  font-size: 150px;
+  animation: blink 1s infinite, colorChange 3s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes colorChange {
+  0%   { color: rgb(239, 240, 241); }
+  25%  { color: orange; }
+  50%  { color: rgb(169, 133, 140); }
+  75%  { color: rgb(248, 18, 248); }
+  100% { color: gold; }
+}
+
+.crackers {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.blast {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: red;
+  border-radius: 50%;
+  animation: explode 1s infinite ease-in-out;
+}
+
+.blast:nth-child(2) {
+  left: 30%;
+  background-color: yellow;
+  animation-delay: 0.5s;
+}
+
+.blast:nth-child(3) {
+  left: 70%;
+  background-color: orange;
+  animation-delay: 1s;
+}
+
+@keyframes explode {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-200px) scale(2);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0;
+  }
+} 
+
